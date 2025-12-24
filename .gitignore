@@ -1,1 +1,21 @@
+# Binaries
+testbin
+httpserver
+tcplistener
+udpsender
+*.exe
+*.test
+*.out
+
+# Assets and Data
 assets/
+messages.txt
+
+# Logs and Temp files
+server.log
+server_out.txt
+Untitled
+.qodo/
+
+# Go
+vendor/
